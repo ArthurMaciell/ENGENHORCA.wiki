@@ -1,6 +1,6 @@
 # ENGENHORCA
 
-## EMBEDDING: 
+# EMBEDDING: 
 Um embedding é basicamente uma representação matemática de um texto, imagem ou outro dado, feita de forma que o significado (semântico) do conteúdo seja preservado — mas transformado em números que o computador consegue comparar e processar rapidamente.
 
 ## Pensa assim:
