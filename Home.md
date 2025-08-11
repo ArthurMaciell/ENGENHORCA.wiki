@@ -101,3 +101,8 @@ O fluxo será:
 * Rápido para coleções pequenas e médias
 
 * Aceita texto, imagens (via metadados) e outros formatos
+
+
+---
+## Pipeline
+<img width="1126" height="357" alt="image" src="https://github.com/user-attachments/assets/9909d778-a04e-47bf-98aa-a463881c9b03" />
